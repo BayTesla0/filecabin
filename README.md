@@ -1,3 +1,5 @@
+<img width="1307" height="849" alt="image" src="https://github.com/user-attachments/assets/4d2c1da2-cf12-4ebe-9f5e-05edc60dcfed" />
+
 Türkçe 
 
 Akıllı Disk Analiz, Boyut Yönetimi ve İkiz Dosya Temizleme Programı
